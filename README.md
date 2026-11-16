@@ -10,7 +10,7 @@ AI 301 (Natural Language Processing and Conversational AI), University of Tennes
 
 | Path | What it is |
 |---|---|
-| `AI_301_Final_Project_Code.ipynb` | The Colab notebook: extraction, passages, test set check, BM25, FAISS, scoring. The progress note is at the top. |
+| `AI_301_Final_Project_Team7_Code` | The Colab notebook: extraction, passages, test set check, BM25, FAISS, scoring. The progress note is at the top. |
 | `data/test_set.csv` | Our 20 test questions (16 answerable, 4 not) with answers and gold passage IDs |
 | `DATA_NOTES.md` | Data source, license, passage structure, extraction issues, answer key, scoring rules |
 | `results/` | Retrieval results tables saved by notebook section 11H |
