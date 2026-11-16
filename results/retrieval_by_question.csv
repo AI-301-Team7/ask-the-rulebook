@@ -1,0 +1,17 @@
+qid,question,gold_citations,bm25_hit@5,bm25_gold_rank,bm25_top5,bm25_hit@10,faiss_hit@5,faiss_gold_rank,faiss_top5,faiss_hit@10,result
+Q01,What is the penalty for delay of game?,4-6-5,1,1.0,4-6-5|14-5-1|4-5-5|7-6-3|4-6-1,1,1,2,4-6-1|4-6-5|4-6-2|4-7-1|4-5-5,1,both hit
+Q02,How many timeouts does each team get in a half?,4-5-1,1,2.0,16-1-4|4-5-1|4-5-4|16-1-3|15-1-1,1,1,3,4-5-4|3-36-1|4-5-1|4-7-3|4-1-3,1,both hit
+Q03,Can the kicking team declare an onside kick whenever it wants?,6-1-6,1,2.0,6-1-1|6-1-6|18-1-2|6-2-5|3-17-5,1,1,1,6-1-6|6-2-5|3-17-5|6-1-1|6-1-3,1,both hit
+Q04,Can the league office help decide a disqualification when no foul was called on the field?,19-2,1,1.0,19-2|15-1-2|15-7-2|15-3-3|5-4-7,1,1,1,19-2|15-3-10|13-1-8|14-1-1|15-3-3,1,both hit
+Q06,"If a team kicks off from the 50-yard line and it ends in a touchback, where does the receiving team get the ball?",6-1-5,1,1.0,6-1-5|14-4-8|9-5-1|9-3-2|9-2-2,1,1,2,11-6-3|6-1-5|11-6-1|11-6-2|9-4-1,1,both hit
+Q07,"On a kickoff, how many receiving-team players have to line up in the setup zone?",6-1-3,1,1.0,6-1-3|6-1-2|6-1-6|6-2-1|3-17-5,1,1,2,6-1-2|6-1-3|5-3-1|6-1-5|7-5-1,1,both hit
+Q08,How long is each quarter in an NFL game?,4-1-1,0,7.0,16-1-3|17-1-4|5-3-1|5-4-2|4-5-1,1,1,1,4-1-1|16-1-3|4-1-3|1-1-1|4-1-2,1,FAISS only
+Q09,"In a regular-season game, does a touchdown on the first drive of overtime end the game?",16-1-3,1,3.0,15-3-9|16-1-1|16-1-3|16-1-4|4-3-2,1,1,2,16-1-1|16-1-3|16-1-4|4-8-2|16-1-5,1,both hit
+Q10,How much time does the offense have to snap the ball between plays?,4-6-1|4-6-2,1,1.0,4-6-1|5-2-10|4-7-1|16-1-4|15-5-2,1,1,1,4-6-1|7-4-6|4-7-3|4-6-3|4-7-1,1,both hit
+Q11,How many points is a safety worth?,11-1-2,1,2.0,16-1-4|11-1-2|11-3-2|14-2-3|15-3-8,1,1,1,11-1-2|3-28|11-5-1|9-4-3|3-13-2,1,both hit
+Q12,How many replay challenges does a head coach get?,15-1-1,1,1.0,15-1-1|15-7-3|15-3-10|5-2-9|5-2-10,1,1,1,15-1-1|15-7-3|18-1-1|15-9|5-3-3,1,both hit
+Q13,Is the quarterback allowed to spike the ball to stop the clock?,8-2-1,1,1.0,8-2-1|7-4-8|7-4-2|7-4-7|4-5-1,1,0,11,4-7-1|4-3-1|8-4-7|15-3-9|7-4-7,0,BM25 only
+Q14,How much air pressure is supposed to be in an NFL game ball?,2-1,0,,8-2-1|8-5-1|7-3-3|17-1-4|13-1-6,0,1,1,2-1|2-2|6-2-2|11-5-2|5-1-1,1,FAISS only
+Q15,How many offensive players have to be on the line of scrimmage at the snap?,7-5-1,0,10.0,8-1-5|15-3-8|5-2-10|9-1-3|7-4-2,1,1,1,7-5-1|7-6-3|7-4-8|3-18-3|3-24-4,1,FAISS only
+Q16,"If a defender commits pass interference in the end zone, where does the offense get the ball?",8-5-4,0,7.0,11-5-1|14-3-6|8-5-3|8-7-7|14-4-6,1,1,4,8-5-1|14-4-5|8-4-3|8-5-4|8-4-4,1,FAISS only
+Q17,What is the penalty for roughing the passer?,12-2-11,1,1.0,12-2-11|8-1-2|15-3-3|15-9|8-2-1,1,1,1,12-2-11|12-2-8|12-2-13|8-2-1|14-4-5,1,both hit

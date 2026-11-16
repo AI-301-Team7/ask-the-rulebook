@@ -1,0 +1,21 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "pypdf": "5.1.0",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cu130",
+  "rank-bm25": "0.2.2",
+  "faiss-cpu": "1.15.1",
+  "langchain": "1.4.9",
+  "langchain-huggingface": "1.2.3",
+  "sentence-transformers": "5.7.0",
+  "embed_model": "thenlper/gte-small",
+  "passages": 388,
+  "faiss_index": "IndexFlatIP",
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75
+  }
+}
