@@ -1,0 +1,12 @@
+# The NFL rulebook is copyrighted: never commit the PDF or the extracted full text
+*.pdf
+outputs/
+passages_*.jsonl
+
+# Embeddings and FAISS index files are rebuilt by the notebook
+*.index
+*.npy
+
+# Colab / Python clutter
+__pycache__/
+.ipynb_checkpoints/
