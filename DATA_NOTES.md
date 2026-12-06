@@ -131,7 +131,7 @@ This is Charlie's area, so these are suggestions, not decisions: put "Rule 12-2-
 - Hit@5 = 1 if any `gold_citations` ID is in the top 5. Report it as a count and a percent ("12 of 16, 75%"). Also report hit@10 (sprint plan).
 - Use `score_retrieval()` from notebook section 9 for every system so they're all scored the same way.
 
-**Answers (no-retrieval Qwen and RAG), all 20 questions:**
+**Answers (no-passage Gemma 4 and RAG), all 20 questions:** (the answer model changed from Qwen2.5-1.5B-Instruct to Gemma 4, `gemma4:e4b`, on Nov 26, before any answers were scored)
 - **Correct:** states every `must_include` fact and says nothing that contradicts the rulebook. Missing a fact = not correct (no partial credit in the headline number, but note it).
 - **Unanswerable items:** correct only if the system says the rulebook doesn't cover it and doesn't invent a rule, number, or recommendation.
 - **Grounded:** the cited Rule-Section-Article was in that system's retrieved passages **and** is in `gold_citations`. If it was retrieved but isn't gold, a scorer checks whether that passage really supports the answer. A correct abstention on an unanswerable item counts as grounded.
@@ -142,7 +142,7 @@ This is Charlie's area, so these are suggestions, not decisions: put "Rule 12-2-
 
 1. **Q01 strict gold.** 4-5-1 and 4-5-4 also mention a 5-yard delay penalty, but only for narrower cases. Right now only 4-6-5 counts. Keep it strict?
 2. **Q10 has two gold passages.** Right now a hit counts if either one is retrieved, but the answer needs both numbers to be correct. OK?
-3. **"Grounded" for the no-retrieval baseline.** If grounded means "cites a retrieved rule," no-retrieval Qwen scores 0 automatically, which makes our "beat the baseline" claim meaningless. Proposal: report three numbers for both Qwen runs: (a) correct, (b) correct + cites a gold rule, (c) correct + grounded (RAG only).
+3. **"Grounded" for the no-retrieval baseline.** If grounded means "cites a retrieved rule," the no-passage baseline scores 0 automatically, which makes our "beat the baseline" claim meaningless. Proposal: report three numbers for both answer runs: (a) correct, (b) correct + cites a gold rule, (c) correct + grounded (RAG only).
 4. **"At least 2 questions above BM25."** I read this as: semantic hit@5 count is at least BM25's count + 2. Need to confirm before results come in so we can't move the goalposts.
 5. **Embedding text.** Put the rule number and titles in front of the passage text? (Charlie's call; see Section 5.)
 6. **Which splitter is official.** The sprint plan gives extraction to Lewis and splitting to Sam. This notebook has a working version that matches the counts above. We should pick one and use it everywhere so passage IDs line up with the answer key.
